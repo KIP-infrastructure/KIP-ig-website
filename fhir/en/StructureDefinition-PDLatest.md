@@ -1,4 +1,4 @@
-# Search Parameter - Latest for PlanDefinitions - KIP Infrastructure v2.27.3
+# Search Parameter - Latest for PlanDefinitions - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/StructureDefinition/PDLatest | *Version*:2.27.3 |
+| *Official URL*:https://kip.rkkp.dk/fhir/StructureDefinition/PDLatest | *Version*:2.27.4 |
 | Active as of 2025-07-15 | *Computable Name*:SearchParameterPlanDefinitionLatest |
 
 Limit response of PlanDefinitions to match given Latest.
@@ -40,7 +40,7 @@ Other representations of profile: [CSV](../StructureDefinition-PDLatest.csv), [E
   "resourceType" : "StructureDefinition",
   "id" : "PDLatest",
   "url" : "https://kip.rkkp.dk/fhir/StructureDefinition/PDLatest",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "SearchParameterPlanDefinitionLatest",
   "title" : "Search Parameter - Latest for PlanDefinitions",
   "status" : "active",

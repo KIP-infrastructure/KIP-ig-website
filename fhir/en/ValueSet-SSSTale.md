@@ -1,4 +1,4 @@
-# Scandinavian Stroke Scale - Tale - KIP Infrastructure v2.27.3
+# Scandinavian Stroke Scale - Tale - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SSSTale | *Version*:2.27.3 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SSSTale | *Version*:2.27.4 |
 | Active as of 2022-06-23 | *Computable Name*:SSSTale |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "SSSTale",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/SSSTale",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "SSSTale",
   "title" : "Scandinavian Stroke Scale - Tale",
   "status" : "active",

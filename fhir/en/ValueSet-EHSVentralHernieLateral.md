@@ -1,4 +1,4 @@
-# EHS ventral hernie - lateral - KIP Infrastructure v2.27.3
+# EHS ventral hernie - lateral - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/EHSVentralHernieLateral | *Version*:2.27.3 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/EHSVentralHernieLateral | *Version*:2.27.4 |
 | Active as of 2022-07-20 | *Computable Name*:EHSVentralHernieLateral |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "EHSVentralHernieLateral",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/EHSVentralHernieLateral",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "EHSVentralHernieLateral",
   "title" : "EHS ventral hernie - lateral",
   "status" : "active",

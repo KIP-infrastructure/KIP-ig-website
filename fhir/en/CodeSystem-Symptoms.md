@@ -1,4 +1,4 @@
-# Symptoms - KIP Infrastructure v2.27.3
+# Symptoms - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/Symptoms | *Version*:2.27.3 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/Symptoms | *Version*:2.27.4 |
 | Active as of 2022-07-11 | *Computable Name*:Symptoms |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "Symptoms",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/Symptoms",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "Symptoms",
   "title" : "Symptoms",
   "status" : "active",

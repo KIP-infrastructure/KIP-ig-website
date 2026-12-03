@@ -1,4 +1,4 @@
-# Hernie størrelse - KIP Infrastructure v2.27.3
+# Hernie størrelse - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/HernieStoerrelse | *Version*:2.27.3 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/HernieStoerrelse | *Version*:2.27.4 |
 | Active as of 2022-07-20 | *Computable Name*:HernieStoerrelse |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "HernieStoerrelse",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/HernieStoerrelse",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "HernieStoerrelse",
   "title" : "Hernie størrelse",
   "status" : "active",

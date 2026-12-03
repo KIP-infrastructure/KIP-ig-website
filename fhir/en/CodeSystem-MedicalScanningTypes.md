@@ -1,4 +1,4 @@
-# Medical scanning types - KIP Infrastructure v2.27.3
+# Medical scanning types - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/MedicalScanningTypes | *Version*:2.27.3 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/MedicalScanningTypes | *Version*:2.27.4 |
 | Active as of 2022-06-27 | *Computable Name*:MedicalScanningTypesCS |
 
  
@@ -36,7 +36,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "MedicalScanningTypes",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/MedicalScanningTypes",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "MedicalScanningTypesCS",
   "title" : "Medical scanning types",
   "status" : "active",

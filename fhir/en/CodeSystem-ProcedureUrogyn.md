@@ -1,4 +1,4 @@
-# Procedurekoder - Urogynækologi (DUGA) - KIP Infrastructure v2.27.3
+# Procedurekoder - Urogynækologi (DUGA) - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/ProcedureUrogyn | *Version*:2.27.3 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/ProcedureUrogyn | *Version*:2.27.4 |
 | Active as of 2024-02-14 | *Computable Name*:ProcedureUrogyn |
 
  
@@ -45,7 +45,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "ProcedureUrogyn",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/ProcedureUrogyn",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "ProcedureUrogyn",
   "title" : "Procedurekoder - Urogynækologi (DUGA)",
   "status" : "active",

@@ -1,4 +1,4 @@
-# Cytogenetiske forandringer - KIP Infrastructure v2.27.3
+# Cytogenetiske forandringer - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/CytogeneticChanges | *Version*:2.27.3 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/CytogeneticChanges | *Version*:2.27.4 |
 | Active as of 2022-07-15 | *Computable Name*:CytogeneticChanges |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "CytogeneticChanges",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/CytogeneticChanges",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "CytogeneticChanges",
   "title" : "Cytogenetiske forandringer",
   "status" : "active",

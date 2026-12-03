@@ -1,4 +1,4 @@
-# Histologisk klassifikation (fordøjelsessystemet) - KIP Infrastructure v2.27.3
+# Histologisk klassifikation (fordøjelsessystemet) - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/TumorClassificationHistology | *Version*:2.27.3 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/TumorClassificationHistology | *Version*:2.27.4 |
 | Active as of 2022-05-31 | *Computable Name*:TumorClassificationHistology |
 
  
@@ -33,7 +33,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "TumorClassificationHistology",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/TumorClassificationHistology",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "TumorClassificationHistology",
   "title" : "Histologisk\tklassifikation (fordøjelsessystemet)",
   "status" : "active",

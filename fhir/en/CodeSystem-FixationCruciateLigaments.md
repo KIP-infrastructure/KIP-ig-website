@@ -1,4 +1,4 @@
-# Fixation for cruciate ligaments (femur and tibia); types of screws - KIP Infrastructure v2.27.3
+# Fixation for cruciate ligaments (femur and tibia); types of screws - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/FixationCruciateLigaments | *Version*:2.27.3 |
-| Active as of 2025-03-04 | *Computable Name*:FixationCruciateLigaments |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/FixationCruciateLigaments | *Version*:2.27.4 |
+| Active as of 2026-10-27 | *Computable Name*:FixationCruciateLigaments |
 
  
 Fixation for cruciate ligaments (femur and tibia), types of screws 
@@ -33,11 +33,11 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "FixationCruciateLigaments",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/FixationCruciateLigaments",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "FixationCruciateLigaments",
   "title" : "Fixation for cruciate ligaments (femur and tibia); types of screws",
   "status" : "active",
-  "date" : "2025-03-04T00:00:00+02:00",
+  "date" : "2026-10-27T00:00:00+02:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
@@ -53,7 +53,7 @@ This Code system is referenced in the definition of the following value sets:
   "description" : "Fixation for cruciate ligaments (femur and tibia), types of screws",
   "caseSensitive" : false,
   "content" : "complete",
-  "count" : 66,
+  "count" : 68,
   "property" : [{
     "code" : "comment",
     "uri" : "http://hl7.org/fhir/concept-properties#comment",
@@ -403,6 +403,16 @@ This Code system is referenced in the definition of the following value sets:
       "code" : "inactive",
       "valueBoolean" : false
     }]
+  },
+  {
+    "code" : "stryker_procinch_adjustable",
+    "display" : "Stryker ProCinch Adjustable Loop",
+    "definition" : "Stryker ProCinch Adjustable Loop"
+  },
+  {
+    "code" : "stryker_procinch_button",
+    "display" : "Stryker ProCinch Button",
+    "definition" : "Stryker ProCinch Button"
   },
   {
     "code" : "stryker_titanium",

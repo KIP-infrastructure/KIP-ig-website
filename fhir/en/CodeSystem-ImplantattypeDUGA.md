@@ -1,4 +1,4 @@
-# Implantattype - Urogynækologi (DUGA) - KIP Infrastructure v2.27.3
+# Implantattype - Urogynækologi (DUGA) - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/ImplantattypeDUGA | *Version*:2.27.3 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/ImplantattypeDUGA | *Version*:2.27.4 |
 | Active as of 2024-02-14 | *Computable Name*:ImplantattypeDUGACS |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "ImplantattypeDUGA",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/ImplantattypeDUGA",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "ImplantattypeDUGACS",
   "title" : "Implantattype - Urogynækologi (DUGA)",
   "status" : "active",

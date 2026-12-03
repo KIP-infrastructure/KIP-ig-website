@@ -1,4 +1,4 @@
-# Lesion type - KIP Infrastructure v2.27.3
+# Lesion type - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/LesionType | *Version*:2.27.3 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/LesionType | *Version*:2.27.4 |
 | Active as of 2022-09-19 | *Computable Name*:LesionType |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "LesionType",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/LesionType",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "LesionType",
   "title" : "Lesion type",
   "status" : "active",

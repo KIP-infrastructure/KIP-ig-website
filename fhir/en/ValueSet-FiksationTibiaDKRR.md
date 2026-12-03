@@ -1,4 +1,4 @@
-# Fiksation, Tibia (DKRR) - KIP Infrastructure v2.27.3
+# Fiksation, Tibia (DKRR) - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/FiksationTibiaDKRR | *Version*:2.27.3 |
-| Active as of 2022-09-21 | *Computable Name*:FiksationTibiaDKRR |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/FiksationTibiaDKRR | *Version*:2.27.4 |
+| Active as of 2026-10-27 | *Computable Name*:FiksationTibiaDKRR |
 
  
 Fiksation, Tibia (DKRR) 
@@ -37,11 +37,11 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "FiksationTibiaDKRR",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/FiksationTibiaDKRR",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "FiksationTibiaDKRR",
   "title" : "Fiksation, Tibia (DKRR)",
   "status" : "active",
-  "date" : "2022-09-21T00:00:00+02:00",
+  "date" : "2026-10-27T00:00:00+02:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
@@ -225,6 +225,14 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
       {
         "code" : "stryker_procinch",
         "display" : "Stryker ProCinch"
+      },
+      {
+        "code" : "stryker_procinch_adjustable",
+        "display" : "Stryker ProCinch Adjustable Loop"
+      },
+      {
+        "code" : "stryker_procinch_button",
+        "display" : "Stryker ProCinch Button"
       },
       {
         "code" : "stryker_titanium",

@@ -1,4 +1,4 @@
-# Boligforhold (RETSPSYK) - KIP Infrastructure v2.27.3
+# Boligforhold (RETSPSYK) - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/BoligforholdRETSPSYK | *Version*:2.27.3 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/BoligforholdRETSPSYK | *Version*:2.27.4 |
 | Active as of 2022-09-30 | *Computable Name*:BoligforholdRETSPSYK |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "BoligforholdRETSPSYK",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/BoligforholdRETSPSYK",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "BoligforholdRETSPSYK",
   "title" : "Boligforhold (RETSPSYK)",
   "status" : "active",

@@ -1,4 +1,4 @@
-# Cement type - KIP Infrastructure v2.27.3
+# Cement type - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/CementType | *Version*:2.27.3 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/CementType | *Version*:2.27.4 |
 | Active as of 2022-10-13 | *Computable Name*:CementType |
 
  
@@ -33,7 +33,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "CementType",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/CementType",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "CementType",
   "title" : "Cement type",
   "status" : "active",

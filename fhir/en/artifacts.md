@@ -1,4 +1,4 @@
-# Artifacts Summary - KIP Infrastructure v2.27.3
+# Artifacts Summary - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * **Artifacts Summary**

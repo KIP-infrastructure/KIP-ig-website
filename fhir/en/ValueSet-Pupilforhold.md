@@ -1,4 +1,4 @@
-# Pupilforhold - KIP Infrastructure v2.27.3
+# Pupilforhold - KIP Infrastructure v2.27.4
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/Pupilforhold | *Version*:2.27.3 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/Pupilforhold | *Version*:2.27.4 |
 | Active as of 2022-06-28 | *Computable Name*:Pupilforhold |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "Pupilforhold",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/Pupilforhold",
-  "version" : "2.27.3",
+  "version" : "2.27.4",
   "name" : "Pupilforhold",
   "title" : "Pupilforhold",
   "status" : "active",
