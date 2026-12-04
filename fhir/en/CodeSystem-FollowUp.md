@@ -1,4 +1,4 @@
-# Opfølgning - intervaller - KIP Infrastructure v2.27.4
+# Opfølgning - intervaller - KIP Infrastructure v2.27.5
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/FollowUp | *Version*:2.27.4 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/FollowUp | *Version*:2.27.5 |
 | Active as of 2023-07-03 | *Computable Name*:FollowUp |
 
  
@@ -32,7 +32,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "FollowUp",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/FollowUp",
-  "version" : "2.27.4",
+  "version" : "2.27.5",
   "name" : "FollowUp",
   "title" : "Opfølgning - intervaller",
   "status" : "active",

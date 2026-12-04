@@ -1,4 +1,4 @@
-# Undersøgelsestype (DUGA) - KIP Infrastructure v2.27.4
+# Undersøgelsestype (DUGA) - KIP Infrastructure v2.27.5
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/UndersoegelsesTypeDUGA | *Version*:2.27.4 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/UndersoegelsesTypeDUGA | *Version*:2.27.5 |
 | Active as of 2024-03-06 | *Computable Name*:UndersoegelsesTypeDUGA |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "UndersoegelsesTypeDUGA",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/UndersoegelsesTypeDUGA",
-  "version" : "2.27.4",
+  "version" : "2.27.5",
   "name" : "UndersoegelsesTypeDUGA",
   "title" : "Undersøgelsestype (DUGA)",
   "status" : "active",

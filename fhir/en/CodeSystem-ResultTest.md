@@ -1,4 +1,4 @@
-# Result of test - KIP Infrastructure v2.27.4
+# Result of test - KIP Infrastructure v2.27.5
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/ResultTest | *Version*:2.27.4 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/ResultTest | *Version*:2.27.5 |
 | Active as of 2022-06-07 | *Computable Name*:ResultTest |
 
  
@@ -32,7 +32,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "ResultTest",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/ResultTest",
-  "version" : "2.27.4",
+  "version" : "2.27.5",
   "name" : "ResultTest",
   "title" : "Result of test",
   "status" : "active",

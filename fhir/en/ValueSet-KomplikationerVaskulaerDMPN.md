@@ -1,4 +1,4 @@
-# Komplikationer Vaskulær DMPN - KIP Infrastructure v2.27.4
+# Komplikationer Vaskulær DMPN - KIP Infrastructure v2.27.5
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/KomplikationerVaskulaerDMPN | *Version*:2.27.4 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/KomplikationerVaskulaerDMPN | *Version*:2.27.5 |
 | Active as of 2022-07-14 | *Computable Name*:KomplikationerVaskulaerDMPN |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "KomplikationerVaskulaerDMPN",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/KomplikationerVaskulaerDMPN",
-  "version" : "2.27.4",
+  "version" : "2.27.5",
   "name" : "KomplikationerVaskulaerDMPN",
   "title" : "Komplikationer Vaskulær DMPN",
   "status" : "active",

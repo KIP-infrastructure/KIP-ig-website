@@ -1,4 +1,4 @@
-# Imaging - KIP Infrastructure v2.27.4
+# Imaging - KIP Infrastructure v2.27.5
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/Imaging | *Version*:2.27.4 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/Imaging | *Version*:2.27.5 |
 | Active as of 2024-04-29 | *Computable Name*:Imaging |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "Imaging",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/Imaging",
-  "version" : "2.27.4",
+  "version" : "2.27.5",
   "name" : "Imaging",
   "title" : "Imaging",
   "status" : "active",

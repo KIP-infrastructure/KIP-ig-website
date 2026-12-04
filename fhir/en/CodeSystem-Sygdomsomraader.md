@@ -1,4 +1,4 @@
-# Sygdomsområder - KIP Infrastructure v2.27.4
+# Sygdomsområder - KIP Infrastructure v2.27.5
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/Sygdomsomraader | *Version*:2.27.4 |
-| Active as of 2023-05-10 | *Computable Name*:Sygdomsomraader |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/Sygdomsomraader | *Version*:2.27.5 |
+| Active as of 2026-12-03 | *Computable Name*:Sygdomsomraader |
 
  
 Sygdomsområder i KIP 
@@ -33,11 +33,11 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "Sygdomsomraader",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/Sygdomsomraader",
-  "version" : "2.27.4",
+  "version" : "2.27.5",
   "name" : "Sygdomsomraader",
   "title" : "Sygdomsområder",
   "status" : "active",
-  "date" : "2023-05-10T00:00:00+02:00",
+  "date" : "2026-12-03T00:00:00+02:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
@@ -52,7 +52,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "description" : "Sygdomsområder i KIP",
   "content" : "complete",
-  "count" : 27,
+  "count" : 28,
   "property" : [{
     "code" : "comment",
     "uri" : "http://hl7.org/fhir/concept-properties#comment",
@@ -150,7 +150,28 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "dkrr",
     "display" : "DKRR",
-    "definition" : "Dansk Korsbåndsregister"
+    "definition" : "Dansk Korsbåndsregister",
+    "property" : [{
+      "code" : "comment",
+      "valueString" : "Erstattet af dksr (Dansk Korsbånd og Skade Register) pr. 1. januar 2027"
+    },
+    {
+      "code" : "effectiveDate",
+      "valueDateTime" : "2027-01-01T00:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "retired"
+    },
+    {
+      "code" : "inactive",
+      "valueBoolean" : true
+    }]
+  },
+  {
+    "code" : "dksr",
+    "display" : "DKSR",
+    "definition" : "Dansk Korsbånd og Skade Register"
   },
   {
     "code" : "dmpn",

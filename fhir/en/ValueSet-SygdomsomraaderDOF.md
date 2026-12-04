@@ -1,4 +1,4 @@
-# Sygdomsområder - Ortopædkirurgi - KIP Infrastructure v2.27.4
+# Sygdomsområder - Ortopædkirurgi - KIP Infrastructure v2.27.5
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SygdomsomraaderDOF | *Version*:2.27.4 |
-| Active as of 2023-05-10 | *Computable Name*:SygdomsomraaderDOF |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SygdomsomraaderDOF | *Version*:2.27.5 |
+| Active as of 2026-12-03 | *Computable Name*:SygdomsomraaderDOF |
 
  
 Alle Sygdomsområder i KIP vedr. ortopædkirurgi 
@@ -37,11 +37,11 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "SygdomsomraaderDOF",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/SygdomsomraaderDOF",
-  "version" : "2.27.4",
+  "version" : "2.27.5",
   "name" : "SygdomsomraaderDOF",
   "title" : "Sygdomsområder - Ortopædkirurgi",
   "status" : "active",
-  "date" : "2023-05-10T00:00:00+02:00",
+  "date" : "2026-12-03T00:00:00+02:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
@@ -67,8 +67,8 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
         "display" : "DKR"
       },
       {
-        "code" : "dkrr",
-        "display" : "DKRR"
+        "code" : "dksr",
+        "display" : "DKSR"
       },
       {
         "code" : "dsr",

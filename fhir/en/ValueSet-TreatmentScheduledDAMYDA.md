@@ -1,4 +1,4 @@
-# Planlagt behandling (DAMYDA) - KIP Infrastructure v2.27.4
+# Planlagt behandling (DAMYDA) - KIP Infrastructure v2.27.5
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/TreatmentScheduledDAMYDA | *Version*:2.27.4 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/TreatmentScheduledDAMYDA | *Version*:2.27.5 |
 | Active as of 2022-07-08 | *Computable Name*:TreatmentScheduledDAMYDA |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "TreatmentScheduledDAMYDA",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/TreatmentScheduledDAMYDA",
-  "version" : "2.27.4",
+  "version" : "2.27.5",
   "name" : "TreatmentScheduledDAMYDA",
   "title" : "Planlagt behandling (DAMYDA)",
   "status" : "active",

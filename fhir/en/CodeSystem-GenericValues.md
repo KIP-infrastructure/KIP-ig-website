@@ -1,4 +1,4 @@
-# Generic values - KIP Infrastructure v2.27.4
+# Generic values - KIP Infrastructure v2.27.5
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/GenericValues | *Version*:2.27.4 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/GenericValues | *Version*:2.27.5 |
 | Active as of 2022-07-06 | *Computable Name*:GenericValues |
 
  
@@ -294,7 +294,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "GenericValues",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/GenericValues",
-  "version" : "2.27.4",
+  "version" : "2.27.5",
   "name" : "GenericValues",
   "title" : "Generic values",
   "status" : "active",

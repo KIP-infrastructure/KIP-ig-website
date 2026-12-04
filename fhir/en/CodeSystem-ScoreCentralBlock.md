@@ -1,4 +1,4 @@
-# Score ved central blokade - KIP Infrastructure v2.27.4
+# Score ved central blokade - KIP Infrastructure v2.27.5
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/ScoreCentralBlock | *Version*:2.27.4 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/ScoreCentralBlock | *Version*:2.27.5 |
 | Active as of 2022-06-09 | *Computable Name*:ScoreCentralBlockCS |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "ScoreCentralBlock",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/ScoreCentralBlock",
-  "version" : "2.27.4",
+  "version" : "2.27.5",
   "name" : "ScoreCentralBlockCS",
   "title" : "Score ved central blokade",
   "status" : "active",

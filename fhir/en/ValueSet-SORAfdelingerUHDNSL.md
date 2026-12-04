@@ -1,4 +1,4 @@
-# SOR: Afdelinger Universitetshospitaler (DNSL) - KIP Infrastructure v2.27.4
+# SOR: Afdelinger Universitetshospitaler (DNSL) - KIP Infrastructure v2.27.5
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SORAfdelingerUHDNSL | *Version*:2.27.4 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SORAfdelingerUHDNSL | *Version*:2.27.5 |
 | Active as of 2024-01-31 | *Computable Name*:SORAfdelingerUHDNSL |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "SORAfdelingerUHDNSL",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/SORAfdelingerUHDNSL",
-  "version" : "2.27.4",
+  "version" : "2.27.5",
   "name" : "SORAfdelingerUHDNSL",
   "title" : "SOR: Afdelinger Universitetshospitaler (DNSL)",
   "status" : "active",

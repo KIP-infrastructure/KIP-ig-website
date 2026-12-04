@@ -1,4 +1,4 @@
-# pTNM type - KIP Infrastructure v2.27.4
+# pTNM type - KIP Infrastructure v2.27.5
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/PTNMtype | *Version*:2.27.4 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/PTNMtype | *Version*:2.27.5 |
 | Active as of 2022-06-08 | *Computable Name*:PTNMtype |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "PTNMtype",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/PTNMtype",
-  "version" : "2.27.4",
+  "version" : "2.27.5",
   "name" : "PTNMtype",
   "title" : "pTNM type",
   "status" : "active",

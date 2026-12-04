@@ -1,4 +1,4 @@
-# Behandlinger foretaget i forbindelse med CMML (MDS) - KIP Infrastructure v2.27.4
+# Behandlinger foretaget i forbindelse med CMML (MDS) - KIP Infrastructure v2.27.5
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/BehandlingCMMLMDS | *Version*:2.27.4 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/BehandlingCMMLMDS | *Version*:2.27.5 |
 | Active as of 2022-07-19 | *Computable Name*:BehandlingCMMLMDS |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "BehandlingCMMLMDS",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/BehandlingCMMLMDS",
-  "version" : "2.27.4",
+  "version" : "2.27.5",
   "name" : "BehandlingCMMLMDS",
   "title" : "Behandlinger foretaget i forbindelse med CMML (MDS)",
   "status" : "active",
