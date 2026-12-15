@@ -1,4 +1,4 @@
-# Behandlingstyper - KIP Infrastructure v2.27.9
+# Behandlingstyper - KIP Infrastructure v2.27.10
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/TreatmentTypeOncology | *Version*:2.27.9 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/TreatmentTypeOncology | *Version*:2.27.10 |
 | Active as of 2022-05-16 | *Computable Name*:TreatmentTypeOncology |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "TreatmentTypeOncology",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/TreatmentTypeOncology",
-  "version" : "2.27.9",
+  "version" : "2.27.10",
   "name" : "TreatmentTypeOncology",
   "title" : "Behandlingstyper",
   "status" : "active",

@@ -1,4 +1,4 @@
-# Anatomy locations, not specified in classifcations (SKS, etc.) - KIP Infrastructure v2.27.9
+# Anatomy locations, not specified in classifcations (SKS, etc.) - KIP Infrastructure v2.27.10
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/AnatomicalLocations | *Version*:2.27.9 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/AnatomicalLocations | *Version*:2.27.10 |
 | Active as of 2022-06-14 | *Computable Name*:AnatomicalLocations |
 
  
@@ -21,6 +21,7 @@ This Code system is referenced in the definition of the following value sets:
 * [Anatomisk lokation 4](ValueSet-AnatomiskLokation4.md)
 * [Placering af brusklæsioner (DKRR)](ValueSet-BrusklaesionPlaceringDKRR.md)
 * [Ledbåndsrekonstruktioner (DKRR)](ValueSet-LedbaandsrekonstruktionDKRR.md)
+* [Ledbåndsrekonstruktioner (DKRR) 2026](ValueSet-LedbaandsrekonstruktionDKRR2026.md)
 * [Anatomisk lokation for anurisme [SAH]](ValueSet-LokationAneurismeSAH.md)
 * [Operationer (DKRR)](ValueSet-OperationerDKRR.md)
 
@@ -37,7 +38,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "AnatomicalLocations",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/AnatomicalLocations",
-  "version" : "2.27.9",
+  "version" : "2.27.10",
   "name" : "AnatomicalLocations",
   "title" : "Anatomy locations, not specified in classifcations (SKS, etc.)",
   "status" : "active",

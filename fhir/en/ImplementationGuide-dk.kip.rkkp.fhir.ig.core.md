@@ -10,11 +10,11 @@
   "id" : "dk.kip.rkkp.fhir.ig.core",
   "language" : "en",
   "url" : "https://kip.rkkp.dk/fhir/ImplementationGuide/dk.kip.rkkp.fhir.ig.core",
-  "version" : "2.27.9",
+  "version" : "2.27.10",
   "name" : "KIP_Infrastructure",
   "title" : "KIP Infrastructure",
   "status" : "active",
-  "date" : "2026-12-15T12:23:01+00:00",
+  "date" : "2026-12-15T12:43:35+00:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
@@ -8297,6 +8297,22 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-LedbaandsrekonstruktionDKRR2026.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/LedbaandsrekonstruktionDKRR2026"
+      },
+      "name" : "Ledbåndsrekonstruktioner (DKRR) 2026",
+      "description" : "Ledbåndsrekonstruktioner (DKRR) 2026",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-LeftRight.html"
       }],
       "reference" : {
@@ -10128,6 +10144,22 @@
       },
       "name" : "Operation - aktuel (DKRR)",
       "description" : "Operation - aktuel (DKRR)",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-OperationerAktuelDKRR2026.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/OperationerAktuelDKRR2026"
+      },
+      "name" : "Operation - aktuel (DKRR) 2026",
+      "description" : "Operation - aktuel (DKRR) 2026",
       "exampleBoolean" : false
     },
     {

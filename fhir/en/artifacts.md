@@ -1,4 +1,4 @@
-# Artifacts Summary - KIP Infrastructure v2.27.9
+# Artifacts Summary - KIP Infrastructure v2.27.10
 
 * [**Table of Contents**](toc.md)
 * **Artifacts Summary**
@@ -425,6 +425,7 @@ These define sets of codes used by systems conforming to this implementation gui
 | [ Laryngoskopigrad  ](ValueSet-LaryngoskopiDegree.md) | Bedst opnåede laryngoskopigrad ved direkte laryngoskopi efter Cormack & Lehane |
 | [ Laryngoskopigrad 2026  ](ValueSet-LaryngoskopiDegree2026.md) | Bedst opnåede laryngoskopigrad ved direkte laryngoskopi efter Cormack & Lehane |
 | [ Ledbåndsrekonstruktioner (DKRR)  ](ValueSet-LedbaandsrekonstruktionDKRR.md) | Ledbåndsrekonstruktioner (DKRR) |
+| [ Ledbåndsrekonstruktioner (DKRR) 2026  ](ValueSet-LedbaandsrekonstruktionDKRR2026.md) | Ledbåndsrekonstruktioner (DKRR) 2026 |
 | [ Left or right  ](ValueSet-LeftRight.md) | Left or right position |
 | [ Leukæmi diagnoser  ](ValueSet-PatobankSNOMEDLeukemiaDiagnose.md) | Leukæmi diagnoser |
 | [ Limnavn (DHDB)  ](ValueSet-LimnavnDHDB.md) | Limnavn (DHDB) |
@@ -508,6 +509,7 @@ These define sets of codes used by systems conforming to this implementation gui
 | [ Onkologisk behandlingsintention  ](ValueSet-OnkologiBehandlingsintention.md) | Behandlingsintention for onkologiske forløb |
 | [ Operation - Danmark/Udlandet (DHR)  ](ValueSet-OperationDanmarkUdlandetDHR.md) | Operation - Danmark/Udlandet (DHR) |
 | [ Operation - aktuel (DKRR)  ](ValueSet-OperationerAktuelDKRR.md) | Operation - aktuel (DKRR) |
+| [ Operation - aktuel (DKRR) 2026  ](ValueSet-OperationerAktuelDKRR2026.md) | Operation - aktuel (DKRR) 2026 |
 | [ Operation Ikke Gennemført (DCCG)  ](ValueSet-OperationIkkeGennemfortDCCG.md) | Operation Ikke Gennemført: Årsag (DCCG) |
 | [ Operation kanal - antal (DKRR)  ](ValueSet-OperationKanalAntalDKRR.md) | Operation kanal - antal (DKRR) |
 | [ Operation kanal - femur, placering (DKRR)  ](ValueSet-OperationKanalFemurPlaceringDKRR.md) | Operation kanal - femur, placering (DKRR) |

@@ -1,4 +1,4 @@
-# Systemiske præperater - KIP Infrastructure v2.27.9
+# Systemiske præperater - KIP Infrastructure v2.27.10
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/SystemiskPraeparat | *Version*:2.27.9 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/SystemiskPraeparat | *Version*:2.27.10 |
 | Active as of 2022-04-26 | *Computable Name*:SystemiskPraeparat |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "SystemiskPraeparat",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/SystemiskPraeparat",
-  "version" : "2.27.9",
+  "version" : "2.27.10",
   "name" : "SystemiskPraeparat",
   "title" : "Systemiske præperater",
   "status" : "active",

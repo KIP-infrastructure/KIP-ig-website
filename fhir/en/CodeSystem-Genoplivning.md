@@ -1,4 +1,4 @@
-# Genoplivning - KIP Infrastructure v2.27.9
+# Genoplivning - KIP Infrastructure v2.27.10
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/Genoplivning | *Version*:2.27.9 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/Genoplivning | *Version*:2.27.10 |
 | Active as of 2022-06-29 | *Computable Name*:GenoplivningCS |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "Genoplivning",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/Genoplivning",
-  "version" : "2.27.9",
+  "version" : "2.27.10",
   "name" : "GenoplivningCS",
   "title" : "Genoplivning",
   "status" : "active",

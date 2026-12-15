@@ -1,4 +1,4 @@
-# Person relation; relation to another person - KIP Infrastructure v2.27.9
+# Person relation; relation to another person - KIP Infrastructure v2.27.10
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/PersonFamilyRelation | *Version*:2.27.9 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/PersonFamilyRelation | *Version*:2.27.10 |
 | Active as of 2022-06-07 | *Computable Name*:PersonFamilyRelation |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "PersonFamilyRelation",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/PersonFamilyRelation",
-  "version" : "2.27.9",
+  "version" : "2.27.10",
   "name" : "PersonFamilyRelation",
   "title" : "Person relation; relation to another person",
   "status" : "active",

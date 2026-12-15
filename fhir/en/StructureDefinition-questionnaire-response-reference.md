@@ -1,4 +1,4 @@
-# Search Parameter - QuestionnaireReponse on CarePLan - KIP Infrastructure v2.27.9
+# Search Parameter - QuestionnaireReponse on CarePLan - KIP Infrastructure v2.27.10
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/StructureDefinition/questionnaire-response-reference | *Version*:2.27.9 |
+| *Official URL*:https://kip.rkkp.dk/fhir/StructureDefinition/questionnaire-response-reference | *Version*:2.27.10 |
 | Active as of 2022-11-14 | *Computable Name*:SearchParameterQuestionnaireResponseOnCarePlan |
 
 Find CarePlan which cointains a QuestionnaireResponse
@@ -40,7 +40,7 @@ Other representations of profile: [CSV](../StructureDefinition-questionnaire-res
   "resourceType" : "StructureDefinition",
   "id" : "questionnaire-response-reference",
   "url" : "https://kip.rkkp.dk/fhir/StructureDefinition/questionnaire-response-reference",
-  "version" : "2.27.9",
+  "version" : "2.27.10",
   "name" : "SearchParameterQuestionnaireResponseOnCarePlan",
   "title" : "Search Parameter - QuestionnaireReponse on CarePLan",
   "status" : "active",

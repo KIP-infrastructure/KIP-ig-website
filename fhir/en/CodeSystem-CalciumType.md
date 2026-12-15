@@ -1,4 +1,4 @@
-# Calcium type - KIP Infrastructure v2.27.9
+# Calcium type - KIP Infrastructure v2.27.10
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/CalciumType | *Version*:2.27.9 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/CalciumType | *Version*:2.27.10 |
 | Active as of 2022-10-04 | *Computable Name*:CalciumType |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "CalciumType",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/CalciumType",
-  "version" : "2.27.9",
+  "version" : "2.27.10",
   "name" : "CalciumType",
   "title" : "Calcium type",
   "status" : "active",

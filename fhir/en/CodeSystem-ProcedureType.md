@@ -1,4 +1,4 @@
-# Procedure type: Codes for different durations - KIP Infrastructure v2.27.9
+# Procedure type: Codes for different durations - KIP Infrastructure v2.27.10
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/ProcedureType | *Version*:2.27.9 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/ProcedureType | *Version*:2.27.10 |
 | Active as of 2022-07-20 | *Computable Name*:ProcedureType |
 
  
@@ -27,6 +27,7 @@ This Code system is referenced in the definition of the following value sets:
 * [Indgreb - ventralhernie anden minimal indgreb (DHDB)](ValueSet-IndgrebVentralhernieAndenDHDB.md)
 * [Indgreb - ventralhernie (DHDB)](ValueSet-IndgrebVentralhernieDHDB.md)
 * [Ledbåndsrekonstruktioner (DKRR)](ValueSet-LedbaandsrekonstruktionDKRR.md)
+* [Ledbåndsrekonstruktioner (DKRR) 2026](ValueSet-LedbaandsrekonstruktionDKRR2026.md)
 * [Operation - aktuel (DKRR)](ValueSet-OperationerAktuelDKRR.md)
 * [Operationer (DKRR)](ValueSet-OperationerDKRR.md)
 * [Operativ Procedurekategori (DCCG)](ValueSet-OperativProcedureKategoriDCCG.md)
@@ -69,7 +70,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "ProcedureType",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/ProcedureType",
-  "version" : "2.27.9",
+  "version" : "2.27.10",
   "name" : "ProcedureType",
   "title" : "Procedure type: Codes for different durations",
   "status" : "active",

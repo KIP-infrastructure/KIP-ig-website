@@ -1,4 +1,4 @@
-# Operation type - KIP Infrastructure v2.27.9
+# Operation type - KIP Infrastructure v2.27.10
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/OperationType | *Version*:2.27.9 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/OperationType | *Version*:2.27.10 |
 | Active as of 2022-07-04 | *Computable Name*:OperationType |
 
  
@@ -17,6 +17,7 @@ Operation type (primary, revision, extirpation)
 This Code system is referenced in the definition of the following value sets:
 
 * [Operation - aktuel (DKRR)](ValueSet-OperationerAktuelDKRR.md)
+* [Operation - aktuel (DKRR) 2026](ValueSet-OperationerAktuelDKRR2026.md)
 * [Operationstype (første gangs/recidiv)](ValueSet-OperationstypeFoersteRecidiv.md)
 * [Operationstype - kirurgi (LYFO)](ValueSet-OperationstypeLYFO.md)
 * [Operationstype (primær/revision)](ValueSet-OperationstypePrimaerRevision.md)
@@ -35,7 +36,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "OperationType",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/OperationType",
-  "version" : "2.27.9",
+  "version" : "2.27.10",
   "name" : "OperationType",
   "title" : "Operation type",
   "status" : "active",
