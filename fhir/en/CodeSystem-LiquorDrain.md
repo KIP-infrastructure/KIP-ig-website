@@ -1,4 +1,4 @@
-# Liquor drain - KIP Infrastructure v2.27.6
+# Liquor drain - KIP Infrastructure v2.27.7
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/LiquorDrain | *Version*:2.27.6 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/LiquorDrain | *Version*:2.27.7 |
 | Active as of 2026-09-07 | *Computable Name*:LiquorDrain |
 
  
@@ -16,7 +16,7 @@ Liqour drænage
 
 This Code system is referenced in the definition of the following value sets:
 
-* This CodeSystem is not used here; it may be used elsewhere (e.g. specifications and/or implementations that use this content)
+* [Liqour drænage](ValueSet-LiqourDraenage.md)
 
 -------
 
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "LiquorDrain",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/LiquorDrain",
-  "version" : "2.27.6",
+  "version" : "2.27.7",
   "name" : "LiquorDrain",
   "title" : "Liquor drain",
   "status" : "active",

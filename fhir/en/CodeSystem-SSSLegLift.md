@@ -1,4 +1,4 @@
-# Scandinavian Stroke Scale (SSS) - Leg lift - KIP Infrastructure v2.27.6
+# Scandinavian Stroke Scale (SSS) - Leg lift - KIP Infrastructure v2.27.7
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/SSSLegLift | *Version*:2.27.6 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/SSSLegLift | *Version*:2.27.7 |
 | Active as of 2022-06-23 | *Computable Name*:SSSLegLift |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "SSSLegLift",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/SSSLegLift",
-  "version" : "2.27.6",
+  "version" : "2.27.7",
   "name" : "SSSLegLift",
   "title" : "Scandinavian Stroke Scale (SSS) - Leg lift",
   "status" : "active",

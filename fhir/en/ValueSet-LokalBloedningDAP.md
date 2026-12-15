@@ -1,4 +1,4 @@
-# Lokal blødning (DAP) - KIP Infrastructure v2.27.6
+# Lokal blødning (DAP) - KIP Infrastructure v2.27.7
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/LokalBloedningDAP | *Version*:2.27.6 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/LokalBloedningDAP | *Version*:2.27.7 |
 | Active as of 2026-12-15 | *Computable Name*:LokalBloedningDAP |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "LokalBloedningDAP",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/LokalBloedningDAP",
-  "version" : "2.27.6",
+  "version" : "2.27.7",
   "name" : "LokalBloedningDAP",
   "title" : "Lokal blødning (DAP)",
   "status" : "active",

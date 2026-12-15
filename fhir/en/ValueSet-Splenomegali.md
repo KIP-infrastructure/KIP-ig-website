@@ -1,4 +1,4 @@
-# Splenomegali, udvikling og konstatering - KIP Infrastructure v2.27.6
+# Splenomegali, udvikling og konstatering - KIP Infrastructure v2.27.7
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/Splenomegali | *Version*:2.27.6 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/Splenomegali | *Version*:2.27.7 |
 | Active as of 2022-07-18 | *Computable Name*:Splenomegali |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "Splenomegali",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/Splenomegali",
-  "version" : "2.27.6",
+  "version" : "2.27.7",
   "name" : "Splenomegali",
   "title" : "Splenomegali, udvikling og konstatering",
   "status" : "active",

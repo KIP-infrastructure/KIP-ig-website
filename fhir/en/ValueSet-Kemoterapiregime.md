@@ -1,4 +1,4 @@
-# Kemoterapiregime - KIP Infrastructure v2.27.6
+# Kemoterapiregime - KIP Infrastructure v2.27.7
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/Kemoterapiregime | *Version*:2.27.6 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/Kemoterapiregime | *Version*:2.27.7 |
 | Active as of 2022-07-18 | *Computable Name*:Kemoterapiregime |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "Kemoterapiregime",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/Kemoterapiregime",
-  "version" : "2.27.6",
+  "version" : "2.27.7",
   "name" : "Kemoterapiregime",
   "title" : "Kemoterapiregime",
   "status" : "active",

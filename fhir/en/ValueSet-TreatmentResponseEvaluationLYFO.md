@@ -1,4 +1,4 @@
-# Treatment_Response_Evaluation_LYFO - KIP Infrastructure v2.27.6
+# Treatment_Response_Evaluation_LYFO - KIP Infrastructure v2.27.7
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/TreatmentResponseEvaluationLYFO | *Version*:2.27.6 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/TreatmentResponseEvaluationLYFO | *Version*:2.27.7 |
 | Active as of 2022-07-27 | *Computable Name*:TreatmentResponseEvaluationLYFO |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "TreatmentResponseEvaluationLYFO",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/TreatmentResponseEvaluationLYFO",
-  "version" : "2.27.6",
+  "version" : "2.27.7",
   "name" : "TreatmentResponseEvaluationLYFO",
   "title" : "Treatment_Response_Evaluation_LYFO",
   "status" : "active",

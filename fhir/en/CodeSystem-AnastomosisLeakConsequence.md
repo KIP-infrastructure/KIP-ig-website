@@ -1,4 +1,4 @@
-# Anastomosis leak consequence - KIP Infrastructure v2.27.6
+# Anastomosis leak consequence - KIP Infrastructure v2.27.7
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/AnastomosisLeakConsequence | *Version*:2.27.6 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/AnastomosisLeakConsequence | *Version*:2.27.7 |
 | Active as of 2022-08-22 | *Computable Name*:AnastomosisLeakConsequence |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "AnastomosisLeakConsequence",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/AnastomosisLeakConsequence",
-  "version" : "2.27.6",
+  "version" : "2.27.7",
   "name" : "AnastomosisLeakConsequence",
   "title" : "Anastomosis leak consequence",
   "status" : "active",

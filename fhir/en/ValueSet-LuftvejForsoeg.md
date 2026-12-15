@@ -1,4 +1,4 @@
-# LuftvejForsøgsplan - KIP Infrastructure v2.27.6
+# LuftvejForsøgsplan - KIP Infrastructure v2.27.7
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/LuftvejForsoeg | *Version*:2.27.6 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/LuftvejForsoeg | *Version*:2.27.7 |
 | Active as of 2022-06-01 | *Computable Name*:LuftvejForsoeg |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "LuftvejForsoeg",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/LuftvejForsoeg",
-  "version" : "2.27.6",
+  "version" : "2.27.7",
   "name" : "LuftvejForsoeg",
   "title" : "LuftvejForsøgsplan",
   "status" : "active",

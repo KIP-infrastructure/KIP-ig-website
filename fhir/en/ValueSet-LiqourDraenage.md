@@ -1,4 +1,4 @@
-# Liqour drænage - KIP Infrastructure v2.27.6
+# Liqour drænage - KIP Infrastructure v2.27.7
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/LiqourDraenage | *Version*:2.27.6 |
-| Active as of 2026-09-07 | *Computable Name*:LiqourDraenage |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/LiqourDraenage | *Version*:2.27.7 |
+| Active as of 2026-12-14 | *Computable Name*:LiqourDraenage |
 
  
 Liqour drænage 
@@ -19,8 +19,6 @@ Liqour drænage
 This value set is not used here; it may be used elsewhere (e.g. specifications and/or implementations that use this content)
 
 ### Logical Definition (CLD)
-
-No formal definition provided for this value set
 
  
 
@@ -39,11 +37,11 @@ No formal definition provided for this value set
   "resourceType" : "ValueSet",
   "id" : "LiqourDraenage",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/LiqourDraenage",
-  "version" : "2.27.6",
+  "version" : "2.27.7",
   "name" : "LiqourDraenage",
   "title" : "Liqour drænage",
   "status" : "active",
-  "date" : "2026-09-07T00:00:00+02:00",
+  "date" : "2026-12-14T00:00:00+01:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
@@ -56,7 +54,24 @@ No formal definition provided for this value set
       "value" : "rbk@trifork.com"
     }]
   }],
-  "description" : "Liqour drænage"
+  "description" : "Liqour drænage",
+  "compose" : {
+    "include" : [{
+      "system" : "https://kip.rkkp.dk/fhir/CodeSystem/LiquorDrain",
+      "concept" : [{
+        "code" : "VentricularDrain",
+        "display" : "Ventrikulært dræn"
+      },
+      {
+        "code" : "PermanentShunt",
+        "display" : "Permanent dræn"
+      },
+      {
+        "code" : "LumbarDrain",
+        "display" : "Lumbalt dræn"
+      }]
+    }]
+  }
 }
 
 ```

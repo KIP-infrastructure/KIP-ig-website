@@ -1,4 +1,4 @@
-# ValueSetLatest - KIP Infrastructure v2.27.6
+# ValueSetLatest - KIP Infrastructure v2.27.7
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/SearchParameter/ValueSetLatest | *Version*:2.27.6 |
+| *Official URL*:https://kip.rkkp.dk/fhir/SearchParameter/ValueSetLatest | *Version*:2.27.7 |
 | Active as of 2026-12-15 | *Computable Name*:ValueSetLatest |
 
  
@@ -23,10 +23,10 @@ Search ValueSet for 'latest' extension
   "resourceType" : "SearchParameter",
   "id" : "ValueSetLatest",
   "url" : "https://kip.rkkp.dk/fhir/SearchParameter/ValueSetLatest",
-  "version" : "2.27.6",
+  "version" : "2.27.7",
   "name" : "ValueSetLatest",
   "status" : "active",
-  "date" : "2026-12-15T10:38:23+00:00",
+  "date" : "2026-12-15T11:17:32+00:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",

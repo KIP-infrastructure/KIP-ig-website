@@ -1,4 +1,4 @@
-# UndersøgendeLAB - KIP Infrastructure v2.27.6
+# UndersøgendeLAB - KIP Infrastructure v2.27.7
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/UndersoendeLAB | *Version*:2.27.6 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/UndersoendeLAB | *Version*:2.27.7 |
 | Active as of 2024-05-27 | *Computable Name*:UndersoendeLAB |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "UndersoendeLAB",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/UndersoendeLAB",
-  "version" : "2.27.6",
+  "version" : "2.27.7",
   "name" : "UndersoendeLAB",
   "title" : "UndersøgendeLAB",
   "status" : "active",

@@ -1,4 +1,4 @@
-# Behandlingsplan - KIP Infrastructure v2.27.6
+# Behandlingsplan - KIP Infrastructure v2.27.7
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/TreatmentRegimen | *Version*:2.27.6 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/TreatmentRegimen | *Version*:2.27.7 |
 | Active as of 2022-07-13 | *Computable Name*:TreatmentRegimen |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "TreatmentRegimen",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/TreatmentRegimen",
-  "version" : "2.27.6",
+  "version" : "2.27.7",
   "name" : "TreatmentRegimen",
   "title" : "Behandlingsplan",
   "status" : "active",

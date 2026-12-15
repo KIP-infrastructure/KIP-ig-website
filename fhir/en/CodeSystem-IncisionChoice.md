@@ -1,4 +1,4 @@
-# Incision choice - KIP Infrastructure v2.27.6
+# Incision choice - KIP Infrastructure v2.27.7
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/IncisionChoice | *Version*:2.27.6 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/IncisionChoice | *Version*:2.27.7 |
 | Active as of 2022-06-03 | *Computable Name*:IncisionChoice |
 
  
@@ -33,7 +33,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "IncisionChoice",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/IncisionChoice",
-  "version" : "2.27.6",
+  "version" : "2.27.7",
   "name" : "IncisionChoice",
   "title" : "Incision choice",
   "status" : "active",

@@ -1,4 +1,4 @@
-# Grundlidelse [DHR] - KIP Infrastructure v2.27.6
+# Grundlidelse [DHR] - KIP Infrastructure v2.27.7
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/GrundlidelseDHR | *Version*:2.27.6 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/GrundlidelseDHR | *Version*:2.27.7 |
 | Active as of 2022-07-04 | *Computable Name*:GrundlidelseDHR |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "GrundlidelseDHR",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/GrundlidelseDHR",
-  "version" : "2.27.6",
+  "version" : "2.27.7",
   "name" : "GrundlidelseDHR",
   "title" : "Grundlidelse [DHR]",
   "status" : "active",

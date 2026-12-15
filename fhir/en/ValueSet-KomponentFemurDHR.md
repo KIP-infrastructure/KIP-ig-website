@@ -1,4 +1,4 @@
-# Komponent - femur (DHR) - KIP Infrastructure v2.27.6
+# Komponent - femur (DHR) - KIP Infrastructure v2.27.7
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/KomponentFemurDHR | *Version*:2.27.6 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/KomponentFemurDHR | *Version*:2.27.7 |
 | Active as of 2026-11-05 | *Computable Name*:KomponentFemurDHR |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "KomponentFemurDHR",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/KomponentFemurDHR",
-  "version" : "2.27.6",
+  "version" : "2.27.7",
   "name" : "KomponentFemurDHR",
   "title" : "Komponent - femur (DHR)",
   "status" : "active",
