@@ -1,4 +1,4 @@
-# Fiksation, Femur (DKRR) - KIP Infrastructure v2.27.7
+# Fiksation, Femur (DKRR) - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/FiksationFemurDKRR | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/FiksationFemurDKRR | *Version*:2.27.8 |
 | Active as of 2026-10-27 | *Computable Name*:FiksationFemurDKRR |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "FiksationFemurDKRR",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/FiksationFemurDKRR",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "FiksationFemurDKRR",
   "title" : "Fiksation, Femur (DKRR)",
   "status" : "active",

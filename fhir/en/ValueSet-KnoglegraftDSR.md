@@ -1,4 +1,4 @@
-# Knoglegraft (DSR) - KIP Infrastructure v2.27.7
+# Knoglegraft (DSR) - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/KnoglegraftDSR | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/KnoglegraftDSR | *Version*:2.27.8 |
 | Active as of 2022-10-06 | *Computable Name*:KnoglegraftDSR |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "KnoglegraftDSR",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/KnoglegraftDSR",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "KnoglegraftDSR",
   "title" : "Knoglegraft (DSR)",
   "status" : "active",

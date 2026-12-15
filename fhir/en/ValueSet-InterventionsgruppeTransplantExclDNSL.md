@@ -1,4 +1,4 @@
-# Interventionsgruppe Transplantation Excl (DNSL) - KIP Infrastructure v2.27.7
+# Interventionsgruppe Transplantation Excl (DNSL) - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/InterventionsgruppeTransplantExclDNSL | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/InterventionsgruppeTransplantExclDNSL | *Version*:2.27.8 |
 | Active as of 2024-01-10 | *Computable Name*:InterventionsgruppeTransplantExclDNSL |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "InterventionsgruppeTransplantExclDNSL",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/InterventionsgruppeTransplantExclDNSL",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "InterventionsgruppeTransplantExclDNSL",
   "title" : "Interventionsgruppe Transplantation Excl (DNSL)",
   "status" : "active",

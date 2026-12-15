@@ -1,4 +1,4 @@
-# Contamination degree - KIP Infrastructure v2.27.7
+# Contamination degree - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/ContaminationDegree | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/ContaminationDegree | *Version*:2.27.8 |
 | Active as of 2022-06-28 | *Computable Name*:ContaminationDegree |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "ContaminationDegree",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/ContaminationDegree",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "ContaminationDegree",
   "title" : "Contamination degree",
   "status" : "active",

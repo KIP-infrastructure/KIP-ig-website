@@ -1,4 +1,4 @@
-# Anastomosis leak grading - KIP Infrastructure v2.27.7
+# Anastomosis leak grading - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/AnastomosisLeakGrading | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/AnastomosisLeakGrading | *Version*:2.27.8 |
 | Active as of 2022-08-17 | *Computable Name*:AnastomosisLeakGrading |
 
  
@@ -32,7 +32,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "AnastomosisLeakGrading",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/AnastomosisLeakGrading",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "AnastomosisLeakGrading",
   "title" : "Anastomosis leak grading",
   "status" : "active",

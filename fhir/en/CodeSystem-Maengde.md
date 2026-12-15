@@ -1,4 +1,4 @@
-# Mængde - KIP Infrastructure v2.27.7
+# Mængde - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/Maengde | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/Maengde | *Version*:2.27.8 |
 | Active as of 2024-02-13 | *Computable Name*:Maengde |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "Maengde",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/Maengde",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "Maengde",
   "title" : "Mængde",
   "status" : "active",

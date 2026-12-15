@@ -1,4 +1,4 @@
-# Knee joint arthroplasty - components - KIP Infrastructure v2.27.7
+# Knee joint arthroplasty - components - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/KneeJointArthroplastyComponent | *Version*:2.27.7 |
-| Active as of 2025-03-04 | *Computable Name*:KneeJointArthroplastyComponent |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/KneeJointArthroplastyComponent | *Version*:2.27.8 |
+| Active as of 2026-12-15 | *Computable Name*:KneeJointArthroplastyComponent |
 
  
 Knee joint arthroplasty - components 
@@ -38,11 +38,11 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "KneeJointArthroplastyComponent",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/KneeJointArthroplastyComponent",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "KneeJointArthroplastyComponent",
   "title" : "Knee joint arthroplasty - components",
   "status" : "active",
-  "date" : "2025-03-04T00:00:00+02:00",
+  "date" : "2026-12-15T00:00:00+01:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
@@ -58,7 +58,7 @@ This Code system is referenced in the definition of the following value sets:
   "description" : "Knee joint arthroplasty - components",
   "caseSensitive" : false,
   "content" : "complete",
-  "count" : 174,
+  "count" : 176,
   "property" : [{
     "code" : "comment",
     "uri" : "http://hl7.org/fhir/concept-properties#comment",
@@ -237,6 +237,11 @@ This Code system is referenced in the definition of the following value sets:
     "code" : "episealer_condyle_solo",
     "display" : "Episurf Medical: Episealer Condyle Solo",
     "definition" : "Episurf Medical: Episealer Condyle Solo (Femur)"
+  },
+  {
+    "code" : "envios_physica_zuk",
+    "display" : "Envios: Physica ZUK",
+    "definition" : "Envios: Physica ZUK (Femur)"
   },
   {
     "code" : "howmedica_duracon_all_plastic",
@@ -904,6 +909,11 @@ This Code system is referenced in the definition of the following value sets:
     "code" : "wright_advance_stemmet",
     "display" : "Wright: Advance Stemmet",
     "definition" : "Wright: Advance Stemmet (Femur)"
+  },
+  {
+    "code" : "zimmer_biomet_oxford_anatomic",
+    "display" : "Zimmer Biomet: Oxford Anatomic",
+    "definition" : "Zimmer Biomet: Oxford Anatomic (Tibia)"
   },
   {
     "code" : "zimmer_biomet_oxford_lateral_fixed_bearing",

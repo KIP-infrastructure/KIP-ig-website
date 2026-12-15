@@ -1,4 +1,4 @@
-# Basic disorder - KIP Infrastructure v2.27.7
+# Basic disorder - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/BasicDisorder | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/BasicDisorder | *Version*:2.27.8 |
 | Active as of 2022-07-04 | *Computable Name*:BasicDisorder |
 
  
@@ -38,7 +38,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "BasicDisorder",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/BasicDisorder",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "BasicDisorder",
   "title" : "Basic disorder",
   "status" : "active",

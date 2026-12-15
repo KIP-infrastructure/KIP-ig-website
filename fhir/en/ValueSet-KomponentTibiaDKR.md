@@ -1,4 +1,4 @@
-# Komponent - tibia (DKR) - KIP Infrastructure v2.27.7
+# Komponent - tibia (DKR) - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/KomponentTibiaDKR | *Version*:2.27.7 |
-| Active as of 2025-03-04 | *Computable Name*:KomponentTibiaDKR |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/KomponentTibiaDKR | *Version*:2.27.8 |
+| Active as of 2026-12-15 | *Computable Name*:KomponentTibiaDKR |
 
  
 Komponent - tibia (DKR) 
@@ -37,11 +37,11 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "KomponentTibiaDKR",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/KomponentTibiaDKR",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "KomponentTibiaDKR",
   "title" : "Komponent - tibia (DKR)",
   "status" : "active",
-  "date" : "2025-03-04T00:00:00+02:00",
+  "date" : "2026-12-15T00:00:00+01:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
@@ -59,6 +59,10 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     "include" : [{
       "system" : "https://kip.rkkp.dk/fhir/CodeSystem/KneeJointArthroplastyComponent",
       "concept" : [{
+        "code" : "envios_physica_zuk",
+        "display" : "Envios: Physica ZUK"
+      },
+      {
         "code" : "johnson&johnson_attune_fb",
         "display" : "Johnson & Johnson: Attune FB"
       },
@@ -245,6 +249,10 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
       {
         "code" : "nexgen_zuk",
         "display" : "Zimmer Biomet: NexGen Zuk"
+      },
+      {
+        "code" : "zimmer_biomet_oxford_anatomic",
+        "display" : "Zimmer Biomet: Oxford Anatomic"
       },
       {
         "code" : "biomet_oxford_domed_lateral_pkr",

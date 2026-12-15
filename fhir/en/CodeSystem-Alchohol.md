@@ -1,4 +1,4 @@
-# Alchohol - KIP Infrastructure v2.27.7
+# Alchohol - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/Alchohol | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/Alchohol | *Version*:2.27.8 |
 | Active as of 2022-05-31 | *Computable Name*:Alchohol |
 
  
@@ -33,7 +33,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "Alchohol",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/Alchohol",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "Alchohol",
   "title" : "Alchohol",
   "status" : "active",

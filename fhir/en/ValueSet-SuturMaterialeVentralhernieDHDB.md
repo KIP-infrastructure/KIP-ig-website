@@ -1,4 +1,4 @@
-# Sutur materiale, ventralhernie (DHDB) - KIP Infrastructure v2.27.7
+# Sutur materiale, ventralhernie (DHDB) - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SuturMaterialeVentralhernieDHDB | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SuturMaterialeVentralhernieDHDB | *Version*:2.27.8 |
 | Active as of 2022-07-20 | *Computable Name*:SuturMaterialeVentralhernieDHDB |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "SuturMaterialeVentralhernieDHDB",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/SuturMaterialeVentralhernieDHDB",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "SuturMaterialeVentralhernieDHDB",
   "title" : "Sutur materiale, ventralhernie (DHDB)",
   "status" : "active",

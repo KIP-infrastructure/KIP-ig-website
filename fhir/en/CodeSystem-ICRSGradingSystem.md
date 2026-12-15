@@ -1,4 +1,4 @@
-# ICRS grading system - KIP Infrastructure v2.27.7
+# ICRS grading system - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/ICRSGradingSystem | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/ICRSGradingSystem | *Version*:2.27.8 |
 | Active as of 2022-09-19 | *Computable Name*:ICRSGradingSystem |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "ICRSGradingSystem",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/ICRSGradingSystem",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "ICRSGradingSystem",
   "title" : "ICRS grading system",
   "status" : "active",

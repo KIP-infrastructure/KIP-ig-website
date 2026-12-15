@@ -1,4 +1,4 @@
-# Surgical attire, during operations - KIP Infrastructure v2.27.7
+# Surgical attire, during operations - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/SurgicalAttire | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/SurgicalAttire | *Version*:2.27.8 |
 | Active as of 2022-07-04 | *Computable Name*:SurgicalAttire |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "SurgicalAttire",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/SurgicalAttire",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "SurgicalAttire",
   "title" : "Surgical attire, during operations",
   "status" : "active",

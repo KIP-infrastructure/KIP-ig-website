@@ -1,4 +1,4 @@
-# Downloads - KIP Infrastructure v2.27.7
+# Downloads - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * **Downloads**

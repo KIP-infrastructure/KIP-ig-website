@@ -1,4 +1,4 @@
-# PlanDefinitionUuid - KIP Infrastructure v2.27.7
+# PlanDefinitionUuid - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/SearchParameter/PlanDefinitionUuid | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/SearchParameter/PlanDefinitionUuid | *Version*:2.27.8 |
 | Active as of 2026-12-15 | *Computable Name*:PlanDefinitionUuid |
 
  
@@ -23,10 +23,10 @@ Search by uuid in PlanDefinition
   "resourceType" : "SearchParameter",
   "id" : "PlanDefinitionUuid",
   "url" : "https://kip.rkkp.dk/fhir/SearchParameter/PlanDefinitionUuid",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "PlanDefinitionUuid",
   "status" : "active",
-  "date" : "2026-12-15T11:17:32+00:00",
+  "date" : "2026-12-15T11:54:15+00:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",

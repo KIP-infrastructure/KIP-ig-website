@@ -1,4 +1,4 @@
-# Komponent - femur (DKR) - KIP Infrastructure v2.27.7
+# Komponent - femur (DKR) - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/KomponentFemurDKR | *Version*:2.27.7 |
-| Active as of 2025-03-04 | *Computable Name*:KomponentFemurDKR |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/KomponentFemurDKR | *Version*:2.27.8 |
+| Active as of 2026-12-15 | *Computable Name*:KomponentFemurDKR |
 
  
 Komponent - femur (DKR) 
@@ -37,11 +37,11 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "KomponentFemurDKR",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/KomponentFemurDKR",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "KomponentFemurDKR",
   "title" : "Komponent - femur (DKR)",
   "status" : "active",
-  "date" : "2025-03-04T00:00:00+02:00",
+  "date" : "2026-12-15T00:00:00+01:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
@@ -69,6 +69,10 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
       {
         "code" : "arthrosurface_unicap",
         "display" : "Arthrosurface: Unicap"
+      },
+      {
+        "code" : "envios_physica_zuk",
+        "display" : "Envios: Physica ZUK"
       },
       {
         "code" : "episealer_condyle_solo",

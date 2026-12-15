@@ -1,4 +1,4 @@
-# Ja / Nej / Ikke faglig relevant - KIP Infrastructure v2.27.7
+# Ja / Nej / Ikke faglig relevant - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/JaNejIkkefagligrelevant | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/JaNejIkkefagligrelevant | *Version*:2.27.8 |
 | Active as of 2022-09-06 | *Computable Name*:JaNejIkkefagligrelevant |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "JaNejIkkefagligrelevant",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/JaNejIkkefagligrelevant",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "JaNejIkkefagligrelevant",
   "title" : "Ja / Nej / Ikke faglig relevant",
   "status" : "active",

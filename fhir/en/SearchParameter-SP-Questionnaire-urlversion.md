@@ -1,4 +1,4 @@
-# Questionnaire url+version - KIP Infrastructure v2.27.7
+# Questionnaire url+version - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://kip.sundk.dk/fhir/SearchParameter/SP-Questionnaire-urlversion | *Version*:2.27.7 |
+| *Official URL*:http://kip.sundk.dk/fhir/SearchParameter/SP-Questionnaire-urlversion | *Version*:2.27.8 |
 | Active as of 2026-12-15 | *Computable Name*:urlversion |
 
  
@@ -23,10 +23,10 @@ SearchParameter to match Questionnaire by both url and version
   "resourceType" : "SearchParameter",
   "id" : "SP-Questionnaire-urlversion",
   "url" : "http://kip.sundk.dk/fhir/SearchParameter/SP-Questionnaire-urlversion",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "urlversion",
   "status" : "active",
-  "date" : "2026-12-15T11:17:32+00:00",
+  "date" : "2026-12-15T11:54:15+00:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",

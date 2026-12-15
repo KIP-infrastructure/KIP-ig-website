@@ -1,4 +1,4 @@
-# KAG risk assesment - KIP Infrastructure v2.27.7
+# KAG risk assesment - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/CoronaryArteryGraph | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/CoronaryArteryGraph | *Version*:2.27.8 |
 | Active as of 2022-05-31 | *Computable Name*:CoronaryArteryGraphCS |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "CoronaryArteryGraph",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/CoronaryArteryGraph",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "CoronaryArteryGraphCS",
   "title" : "KAG risk assesment",
   "status" : "active",

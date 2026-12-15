@@ -1,4 +1,4 @@
-# Anatomy locations, not specified in classifcations (SKS, etc.) - KIP Infrastructure v2.27.7
+# Anatomy locations, not specified in classifcations (SKS, etc.) - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/AnatomicalLocations | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/AnatomicalLocations | *Version*:2.27.8 |
 | Active as of 2022-06-14 | *Computable Name*:AnatomicalLocations |
 
  
@@ -37,7 +37,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "AnatomicalLocations",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/AnatomicalLocations",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "AnatomicalLocations",
   "title" : "Anatomy locations, not specified in classifcations (SKS, etc.)",
   "status" : "active",

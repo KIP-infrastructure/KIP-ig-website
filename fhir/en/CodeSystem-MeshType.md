@@ -1,4 +1,4 @@
-# Mesh type - KIP Infrastructure v2.27.7
+# Mesh type - KIP Infrastructure v2.27.8
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/MeshType | *Version*:2.27.7 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/MeshType | *Version*:2.27.8 |
 | Active as of 2022-07-20 | *Computable Name*:MeshType |
 
  
@@ -32,7 +32,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "MeshType",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/MeshType",
-  "version" : "2.27.7",
+  "version" : "2.27.8",
   "name" : "MeshType",
   "title" : "Mesh type",
   "status" : "active",
