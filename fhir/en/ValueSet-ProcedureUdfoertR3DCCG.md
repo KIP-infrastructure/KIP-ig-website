@@ -1,4 +1,4 @@
-# Udført procedure R3 (DCCG) - KIP Infrastructure v2.27.5
+# Udført procedure R3 (DCCG) - KIP Infrastructure v2.27.6
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/ProcedureUdfoertR3DCCG | *Version*:2.27.5 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/ProcedureUdfoertR3DCCG | *Version*:2.27.6 |
 | Active as of 2023-03-02 | *Computable Name*:ProcedureUdfoertR3DCCG |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "ProcedureUdfoertR3DCCG",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/ProcedureUdfoertR3DCCG",
-  "version" : "2.27.5",
+  "version" : "2.27.6",
   "name" : "ProcedureUdfoertR3DCCG",
   "title" : "Udført procedure R3 (DCCG)",
   "status" : "active",

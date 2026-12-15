@@ -1,4 +1,4 @@
-# Home - KIP Infrastructure v2.27.5
+# Home - KIP Infrastructure v2.27.6
 
 * [**Table of Contents**](toc.md)
 * **Home**
@@ -7,8 +7,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ImplementationGuide/dk.kip.rkkp.fhir.ig.core | *Version*:2.27.5 |
-| Active as of 2026-12-04 | *Computable Name*:KIP_Infrastructure |
+| *Official URL*:https://kip.rkkp.dk/fhir/ImplementationGuide/dk.kip.rkkp.fhir.ig.core | *Version*:2.27.6 |
+| Active as of 2026-12-15 | *Computable Name*:KIP_Infrastructure |
 
 ### Introduction
 

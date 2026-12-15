@@ -1,4 +1,4 @@
-# Procedurer, andre (DKRR) - KIP Infrastructure v2.27.5
+# Procedurer, andre (DKRR) - KIP Infrastructure v2.27.6
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/ProcedurerAndreDKRR | *Version*:2.27.5 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/ProcedurerAndreDKRR | *Version*:2.27.6 |
 | Active as of 2022-09-19 | *Computable Name*:ProcedurerAndreDKRR |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "ProcedurerAndreDKRR",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/ProcedurerAndreDKRR",
-  "version" : "2.27.5",
+  "version" : "2.27.6",
   "name" : "ProcedurerAndreDKRR",
   "title" : "Procedurer, andre (DKRR)",
   "status" : "active",

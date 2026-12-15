@@ -1,4 +1,4 @@
-# Lokal blødning (DAP) - KIP Infrastructure v2.27.5
+# Lokal blødning (DAP) - KIP Infrastructure v2.27.6
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/LokalBloedningDAP | *Version*:2.27.5 |
-| Active as of 2022-09-02 | *Computable Name*:LokalBloedningDAP |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/LokalBloedningDAP | *Version*:2.27.6 |
+| Active as of 2026-12-15 | *Computable Name*:LokalBloedningDAP |
 
  
 Lokal blødning fundet i forbindelse med billeddiagnostisk undersøgelse (DAP) 
@@ -37,11 +37,11 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "LokalBloedningDAP",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/LokalBloedningDAP",
-  "version" : "2.27.5",
+  "version" : "2.27.6",
   "name" : "LokalBloedningDAP",
   "title" : "Lokal blødning (DAP)",
   "status" : "active",
-  "date" : "2022-09-02T00:00:00+02:00",
+  "date" : "2026-12-15T00:00:00+01:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
@@ -73,6 +73,14 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
       {
         "code" : "ph_2",
         "display" : "PH 2"
+      },
+      {
+        "code" : "sah",
+        "display" : "SAH"
+      },
+      {
+        "code" : "benhanloeb",
+        "display" : "Behandlingskrævende blødning ved indstikssted"
       }]
     }]
   }

@@ -1,4 +1,4 @@
-# Prosthesis - KIP Infrastructure v2.27.5
+# Prosthesis - KIP Infrastructure v2.27.6
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/Prosthesis | *Version*:2.27.5 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/Prosthesis | *Version*:2.27.6 |
 | Active as of 2022-10-07 | *Computable Name*:Prosthesis |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "Prosthesis",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/Prosthesis",
-  "version" : "2.27.5",
+  "version" : "2.27.6",
   "name" : "Prosthesis",
   "title" : "Prosthesis",
   "status" : "active",

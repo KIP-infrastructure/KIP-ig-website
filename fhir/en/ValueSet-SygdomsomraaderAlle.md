@@ -1,4 +1,4 @@
-# Sygdomsområder - alle - KIP Infrastructure v2.27.5
+# Sygdomsområder - alle - KIP Infrastructure v2.27.6
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SygdomsomraaderAlle | *Version*:2.27.5 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SygdomsomraaderAlle | *Version*:2.27.6 |
 | Active as of 2026-12-03 | *Computable Name*:SygdomsomraaderAlle |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "SygdomsomraaderAlle",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/SygdomsomraaderAlle",
-  "version" : "2.27.5",
+  "version" : "2.27.6",
   "name" : "SygdomsomraaderAlle",
   "title" : "Sygdomsområder - alle",
   "status" : "active",

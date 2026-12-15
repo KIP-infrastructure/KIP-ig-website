@@ -1,4 +1,4 @@
-# Varighed PostOP trombolyseprofylakse (DKR) VitK_anta - KIP Infrastructure v2.27.5
+# Varighed PostOP trombolyseprofylakse (DKR) VitK_anta - KIP Infrastructure v2.27.6
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/VarighedPostOPTrombDKRVitKanta | *Version*:2.27.5 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/VarighedPostOPTrombDKRVitKanta | *Version*:2.27.6 |
 | Active as of 2024-05-13 | *Computable Name*:VarighedPostOPTrombDKRVitKanta |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "VarighedPostOPTrombDKRVitKanta",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/VarighedPostOPTrombDKRVitKanta",
-  "version" : "2.27.5",
+  "version" : "2.27.6",
   "name" : "VarighedPostOPTrombDKRVitKanta",
   "title" : "Varighed PostOP trombolyseprofylakse (DKR) VitK_anta",
   "status" : "active",

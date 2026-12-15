@@ -1,4 +1,4 @@
-# Kognitiv test (DANDEM) - KIP Infrastructure v2.27.5
+# Kognitiv test (DANDEM) - KIP Infrastructure v2.27.6
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/KognitivTestDANDEM | *Version*:2.27.5 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/KognitivTestDANDEM | *Version*:2.27.6 |
 | Active as of 2025-05-09 | *Computable Name*:KognitivTestDANDEM |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "KognitivTestDANDEM",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/KognitivTestDANDEM",
-  "version" : "2.27.5",
+  "version" : "2.27.6",
   "name" : "KognitivTestDANDEM",
   "title" : "Kognitiv test (DANDEM)",
   "status" : "active",

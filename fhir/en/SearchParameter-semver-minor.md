@@ -1,4 +1,4 @@
-# semver-minor - KIP Infrastructure v2.27.5
+# semver-minor - KIP Infrastructure v2.27.6
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/SearchParameter/semver-minor | *Version*:2.27.5 |
-| Active as of 2026-12-04 | *Computable Name*:semver-minor |
+| *Official URL*:https://kip.rkkp.dk/fhir/SearchParameter/semver-minor | *Version*:2.27.6 |
+| Active as of 2026-12-15 | *Computable Name*:semver-minor |
 
  
 Minor version number extracted from version field. 
@@ -23,10 +23,10 @@ Minor version number extracted from version field.
   "resourceType" : "SearchParameter",
   "id" : "semver-minor",
   "url" : "https://kip.rkkp.dk/fhir/SearchParameter/semver-minor",
-  "version" : "2.27.5",
+  "version" : "2.27.6",
   "name" : "semver-minor",
   "status" : "active",
-  "date" : "2026-12-04T12:35:02+00:00",
+  "date" : "2026-12-15T10:38:23+00:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",

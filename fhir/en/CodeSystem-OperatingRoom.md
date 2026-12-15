@@ -1,4 +1,4 @@
-# Operating room, attributes - KIP Infrastructure v2.27.5
+# Operating room, attributes - KIP Infrastructure v2.27.6
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/OperatingRoom | *Version*:2.27.5 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/OperatingRoom | *Version*:2.27.6 |
 | Active as of 2022-07-06 | *Computable Name*:OperatingRoom |
 
  
@@ -32,7 +32,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "OperatingRoom",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/OperatingRoom",
-  "version" : "2.27.5",
+  "version" : "2.27.6",
   "name" : "OperatingRoom",
   "title" : "Operating room, attributes",
   "status" : "active",

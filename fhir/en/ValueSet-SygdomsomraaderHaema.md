@@ -1,4 +1,4 @@
-# Sygdomsområder - HÆMA - KIP Infrastructure v2.27.5
+# Sygdomsområder - HÆMA - KIP Infrastructure v2.27.6
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SygdomsomraaderHaema | *Version*:2.27.5 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SygdomsomraaderHaema | *Version*:2.27.6 |
 | Active as of 2023-05-10 | *Computable Name*:SygdomsomraaderHaema |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "SygdomsomraaderHaema",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/SygdomsomraaderHaema",
-  "version" : "2.27.5",
+  "version" : "2.27.6",
   "name" : "SygdomsomraaderHaema",
   "title" : "Sygdomsområder - HÆMA",
   "status" : "active",
