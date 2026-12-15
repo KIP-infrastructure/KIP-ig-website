@@ -1,4 +1,4 @@
-# Operativ Procedurekategori (Kolon) (DCCG) - KIP Infrastructure v2.27.8
+# Operativ Procedurekategori (Kolon) (DCCG) - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/OperativProcedureKategoriKolonDCCG | *Version*:2.27.8 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/OperativProcedureKategoriKolonDCCG | *Version*:2.27.9 |
 | Active as of 2023-04-13 | *Computable Name*:OperativProcedureKategoriKolonDCCG |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "OperativProcedureKategoriKolonDCCG",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/OperativProcedureKategoriKolonDCCG",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "OperativProcedureKategoriKolonDCCG",
   "title" : "Operativ Procedurekategori (Kolon) (DCCG)",
   "status" : "active",

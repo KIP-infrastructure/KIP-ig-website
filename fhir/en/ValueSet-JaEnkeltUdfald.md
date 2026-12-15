@@ -1,4 +1,4 @@
-# Ja (enkelt udfald) - KIP Infrastructure v2.27.8
+# Ja (enkelt udfald) - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/JaEnkeltUdfald | *Version*:2.27.8 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/JaEnkeltUdfald | *Version*:2.27.9 |
 | Active as of 2022-10-11 | *Computable Name*:JaEnkeltUdfald |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "JaEnkeltUdfald",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/JaEnkeltUdfald",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "JaEnkeltUdfald",
   "title" : "Ja (enkelt udfald)",
   "status" : "active",

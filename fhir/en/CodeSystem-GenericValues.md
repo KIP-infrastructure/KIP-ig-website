@@ -1,4 +1,4 @@
-# Generic values - KIP Infrastructure v2.27.8
+# Generic values - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/GenericValues | *Version*:2.27.8 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/GenericValues | *Version*:2.27.9 |
 | Active as of 2022-07-06 | *Computable Name*:GenericValues |
 
  
@@ -238,6 +238,7 @@ This Code system is referenced in the definition of the following value sets:
 * [Ekstramedullær sygdom](ValueSet-SKSExtraModularDisease.md)
 * [Skematype](ValueSet-Skematype.md)
 * [Slynge (DUGA)](ValueSet-SlyngeDUGA.md)
+* [Slynge (DUGA) 2026](ValueSet-SlyngeDUGA2026.md)
 * [Status](ValueSet-Status.md)
 * [Stråleterapi (LYFO)](ValueSet-StraaleterapiLYFO.md)
 * [Subscapularis (DSR)](ValueSet-SubscapularisDSR.md)
@@ -294,7 +295,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "GenericValues",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/GenericValues",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "GenericValues",
   "title" : "Generic values",
   "status" : "active",

@@ -1,4 +1,4 @@
-# Artifacts Summary - KIP Infrastructure v2.27.8
+# Artifacts Summary - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * **Artifacts Summary**
@@ -666,6 +666,7 @@ These define sets of codes used by systems conforming to this implementation gui
 | [ Skannings metoder 202412  ](ValueSet-MedicalScanningTypes202412.md) | Forskellige skannings metoder |
 | [ Skematype  ](ValueSet-Skematype.md) | Indleveringsform for eksterne skemaer |
 | [ Slynge (DUGA)  ](ValueSet-SlyngeDUGA.md) | Slynge (DUGA) |
+| [ Slynge (DUGA) 2026  ](ValueSet-SlyngeDUGA2026.md) | Slynge (DUGA) 2026 |
 | [ Specificer Cytogenetiske Fund  ](ValueSet-CytogeneticSpecificerFund.md) | Specificer Cytogenetiske Fund |
 | [ Splenomegali, udvikling og konstatering  ](ValueSet-Splenomegali.md) | Splenomegali, udvikling og konstatering |
 | [ Stamcelle type  ](ValueSet-CytogeneticStemCellType.md) | Hvor kommer stamcellerne fra |

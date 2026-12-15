@@ -1,4 +1,4 @@
-# Liqour drænage - KIP Infrastructure v2.27.8
+# Liqour drænage - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/LiqourDraenage | *Version*:2.27.8 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/LiqourDraenage | *Version*:2.27.9 |
 | Active as of 2026-12-14 | *Computable Name*:LiqourDraenage |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "LiqourDraenage",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/LiqourDraenage",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "LiqourDraenage",
   "title" : "Liqour drænage",
   "status" : "active",

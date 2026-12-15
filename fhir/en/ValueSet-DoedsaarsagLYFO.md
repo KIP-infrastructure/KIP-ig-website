@@ -1,4 +1,4 @@
-# Dødsårsag (LYFO) - KIP Infrastructure v2.27.8
+# Dødsårsag (LYFO) - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/DoedsaarsagLYFO | *Version*:2.27.8 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/DoedsaarsagLYFO | *Version*:2.27.9 |
 | Active as of 2022-07-18 | *Computable Name*:DoedsaarsagLYFO |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "DoedsaarsagLYFO",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/DoedsaarsagLYFO",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "DoedsaarsagLYFO",
   "title" : "Dødsårsag (LYFO)",
   "status" : "active",

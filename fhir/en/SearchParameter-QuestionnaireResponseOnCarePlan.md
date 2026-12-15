@@ -1,4 +1,4 @@
-# QuestionnaireResponseOnCarePlan - KIP Infrastructure v2.27.8
+# QuestionnaireResponseOnCarePlan - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/SearchParameter/QuestionnaireResponseOnCarePlan | *Version*:2.27.8 |
+| *Official URL*:https://kip.rkkp.dk/fhir/SearchParameter/QuestionnaireResponseOnCarePlan | *Version*:2.27.9 |
 | Active as of 2026-12-15 | *Computable Name*:QuestionnaireResponseOnCarePlan |
 
  
@@ -23,10 +23,10 @@ Search by a QuestionnaireResponse reference for a CarePlan
   "resourceType" : "SearchParameter",
   "id" : "QuestionnaireResponseOnCarePlan",
   "url" : "https://kip.rkkp.dk/fhir/SearchParameter/QuestionnaireResponseOnCarePlan",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "QuestionnaireResponseOnCarePlan",
   "status" : "active",
-  "date" : "2026-12-15T11:54:15+00:00",
+  "date" : "2026-12-15T12:23:01+00:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",

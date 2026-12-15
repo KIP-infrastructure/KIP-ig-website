@@ -1,4 +1,4 @@
-# Udredning - Klinisk/genetisk - KIP Infrastructure v2.27.8
+# Udredning - Klinisk/genetisk - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/UdredningKliniskGenetisk | *Version*:2.27.8 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/UdredningKliniskGenetisk | *Version*:2.27.9 |
 | Active as of 2022-07-19 | *Computable Name*:UdredningKliniskGenetisk |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "UdredningKliniskGenetisk",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/UdredningKliniskGenetisk",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "UdredningKliniskGenetisk",
   "title" : "Udredning - Klinisk/genetisk",
   "status" : "active",

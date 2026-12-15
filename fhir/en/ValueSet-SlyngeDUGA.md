@@ -1,4 +1,4 @@
-# Slynge (DUGA) - KIP Infrastructure v2.27.8
+# Slynge (DUGA) - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SlyngeDUGA | *Version*:2.27.8 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SlyngeDUGA | *Version*:2.27.9 |
 | Active as of 2024-02-14 | *Computable Name*:SlyngeDUGA |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "SlyngeDUGA",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/SlyngeDUGA",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "SlyngeDUGA",
   "title" : "Slynge (DUGA)",
   "status" : "active",

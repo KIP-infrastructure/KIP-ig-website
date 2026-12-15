@@ -1,4 +1,4 @@
-# PatobankSNOMED koder for cytogenetik - recurrente forandringer (MDS) - KIP Infrastructure v2.27.8
+# PatobankSNOMED koder for cytogenetik - recurrente forandringer (MDS) - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/PatobankSNOMEDCytogenetikMDS | *Version*:2.27.8 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/PatobankSNOMEDCytogenetikMDS | *Version*:2.27.9 |
 | Active as of 2022-07-19 | *Computable Name*:PatobankSNOMEDCytogenetikMDS |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "PatobankSNOMEDCytogenetikMDS",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/PatobankSNOMEDCytogenetikMDS",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "PatobankSNOMEDCytogenetikMDS",
   "title" : "PatobankSNOMED koder for cytogenetik - recurrente forandringer (MDS)",
   "status" : "active",

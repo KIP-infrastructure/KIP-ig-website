@@ -10,11 +10,11 @@
   "id" : "dk.kip.rkkp.fhir.ig.core",
   "language" : "en",
   "url" : "https://kip.rkkp.dk/fhir/ImplementationGuide/dk.kip.rkkp.fhir.ig.core",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "KIP_Infrastructure",
   "title" : "KIP Infrastructure",
   "status" : "active",
-  "date" : "2026-12-15T11:54:15+00:00",
+  "date" : "2026-12-15T12:23:01+00:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
@@ -13712,6 +13712,22 @@
       },
       "name" : "Slynge (DUGA)",
       "description" : "Slynge (DUGA)",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-SlyngeDUGA2026.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/SlyngeDUGA2026"
+      },
+      "name" : "Slynge (DUGA) 2026",
+      "description" : "Slynge (DUGA) 2026",
       "exampleBoolean" : false
     },
     {

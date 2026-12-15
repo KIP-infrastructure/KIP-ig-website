@@ -1,4 +1,4 @@
-# Slynge - Urogynækologi (DUGA) - KIP Infrastructure v2.27.8
+# Slynge - Urogynækologi (DUGA) - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/SlyngeDUGA | *Version*:2.27.8 |
-| Active as of 2024-02-14 | *Computable Name*:SlyngeDUGACS |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/SlyngeDUGA | *Version*:2.27.9 |
+| Active as of 2026-12-01 | *Computable Name*:SlyngeDUGACS |
 
  
 Slynge - Urogynækologi (DUGA) 
@@ -17,6 +17,7 @@ Slynge - Urogynækologi (DUGA)
 This Code system is referenced in the definition of the following value sets:
 
 * [Slynge (DUGA)](ValueSet-SlyngeDUGA.md)
+* [Slynge (DUGA) 2026](ValueSet-SlyngeDUGA2026.md)
 
 -------
 
@@ -31,11 +32,11 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "SlyngeDUGA",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/SlyngeDUGA",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "SlyngeDUGACS",
   "title" : "Slynge - Urogynækologi (DUGA)",
   "status" : "active",
-  "date" : "2024-02-14T00:00:00+02:00",
+  "date" : "2026-12-01T00:00:00+01:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
@@ -50,7 +51,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "description" : "Slynge - Urogynækologi (DUGA)",
   "content" : "complete",
-  "count" : 4,
+  "count" : 5,
   "property" : [{
     "code" : "comment",
     "uri" : "http://hl7.org/fhir/concept-properties#comment",
@@ -94,6 +95,11 @@ This Code system is referenced in the definition of the following value sets:
     "code" : "johnson&johnson",
     "display" : "Johnson & Johnson",
     "definition" : "Johnson & Johnson"
+  },
+  {
+    "code" : "TVTExact",
+    "display" : "TVT Exact (tidligere Johnson & Johnson)",
+    "definition" : "TVT Exact (tidligere Johnson & Johnson)"
   }]
 }
 

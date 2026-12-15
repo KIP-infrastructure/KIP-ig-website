@@ -1,4 +1,4 @@
-# The National Institute of Health Stroke Scale (NIHSS) - 2. Best Gaze - KIP Infrastructure v2.27.8
+# The National Institute of Health Stroke Scale (NIHSS) - 2. Best Gaze - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/NIHSS2Gaze | *Version*:2.27.8 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/NIHSS2Gaze | *Version*:2.27.9 |
 | Active as of 2022-06-23 | *Computable Name*:NIHSS2Gaze |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "NIHSS2Gaze",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/NIHSS2Gaze",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "NIHSS2Gaze",
   "title" : "The National Institute of Health Stroke Scale (NIHSS) - 2. Best Gaze",
   "status" : "active",

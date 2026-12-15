@@ -1,4 +1,4 @@
-# CarePlanSorAuthor - KIP Infrastructure v2.27.8
+# CarePlanSorAuthor - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/SearchParameter/CarePlanSorAuthor | *Version*:2.27.8 |
+| *Official URL*:https://kip.rkkp.dk/fhir/SearchParameter/CarePlanSorAuthor | *Version*:2.27.9 |
 | Active as of 2026-12-15 | *Computable Name*:CarePlan SorAuthor |
 
  
@@ -23,10 +23,10 @@ Search by SOR-code as author on a CarePlan
   "resourceType" : "SearchParameter",
   "id" : "CarePlanSorAuthor",
   "url" : "https://kip.rkkp.dk/fhir/SearchParameter/CarePlanSorAuthor",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "CarePlan SorAuthor",
   "status" : "active",
-  "date" : "2026-12-15T11:54:15+00:00",
+  "date" : "2026-12-15T12:23:01+00:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",

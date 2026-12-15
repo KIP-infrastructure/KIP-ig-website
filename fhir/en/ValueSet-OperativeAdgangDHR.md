@@ -1,4 +1,4 @@
-# Operative adgang (DHR) - KIP Infrastructure v2.27.8
+# Operative adgang (DHR) - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/OperativeAdgangDHR | *Version*:2.27.8 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/OperativeAdgangDHR | *Version*:2.27.9 |
 | Active as of 2022-11-15 | *Computable Name*:OperativeAdgangDHR |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "OperativeAdgangDHR",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/OperativeAdgangDHR",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "OperativeAdgangDHR",
   "title" : "Operative adgang (DHR)",
   "status" : "active",

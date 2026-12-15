@@ -1,4 +1,4 @@
-# Paragraffer (RETSPSYK) - KIP Infrastructure v2.27.8
+# Paragraffer (RETSPSYK) - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/ParagrafferRETSPSYK | *Version*:2.27.8 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/ParagrafferRETSPSYK | *Version*:2.27.9 |
 | Active as of 2022-09-28 | *Computable Name*:ParagrafferRETSPSYK |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "ParagrafferRETSPSYK",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/ParagrafferRETSPSYK",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "ParagrafferRETSPSYK",
   "title" : "Paragraffer (RETSPSYK)",
   "status" : "active",

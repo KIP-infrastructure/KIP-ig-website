@@ -1,4 +1,4 @@
-# Fiksation - cementeret/ucementeret/andet - KIP Infrastructure v2.27.8
+# Fiksation - cementeret/ucementeret/andet - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/FiksationCementeretUcementeretAndet | *Version*:2.27.8 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/FiksationCementeretUcementeretAndet | *Version*:2.27.9 |
 | Active as of 2022-10-13 | *Computable Name*:FiksationCementeretUcementeretAndet |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "FiksationCementeretUcementeretAndet",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/FiksationCementeretUcementeretAndet",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "FiksationCementeretUcementeretAndet",
   "title" : "Fiksation - cementeret/ucementeret/andet",
   "status" : "active",

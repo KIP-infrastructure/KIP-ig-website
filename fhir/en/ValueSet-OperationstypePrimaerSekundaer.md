@@ -1,4 +1,4 @@
-# Operationstype (primær/sekundær) - KIP Infrastructure v2.27.8
+# Operationstype (primær/sekundær) - KIP Infrastructure v2.27.9
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/OperationstypePrimaerSekundaer | *Version*:2.27.8 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/OperationstypePrimaerSekundaer | *Version*:2.27.9 |
 | Active as of 2022-07-20 | *Computable Name*:OperationstypePrimaerSekundaer |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "OperationstypePrimaerSekundaer",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/OperationstypePrimaerSekundaer",
-  "version" : "2.27.8",
+  "version" : "2.27.9",
   "name" : "OperationstypePrimaerSekundaer",
   "title" : "Operationstype (primær/sekundær)",
   "status" : "active",
