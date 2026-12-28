@@ -32,6 +32,36 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
+      # GitHub Pages refuses a deployment over 10 GB, and every release adds a full
+      # copy of the IG (~270 MB) under fhir/<version>/. Only the newest versions are
+      # deployed in full; older ones keep just their package, so HAPI's
+      # /update-ig?version=x.y.z can still install every version. The repository
+      # itself is not changed, only this job's copy before it is uploaded.
+      - name: Keep only the package for older versions
+        shell: bash
+        env:
+          LATEST_VERSIONS_WITH_DOCS: 10
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+
+          versions=$(for d in fhir/[0-9]*.[0-9]*.[0-9]*/; do basename "$d"; done | sort -V)
+          keep=$(tail -n "$LATEST_VERSIONS_WITH_DOCS" <<<"$versions")
+          echo "Deployed in full: $(echo $keep)"
+
+          for v in $versions; do
+            if grep -qx "$v" <<<"$keep"; then
+              continue
+            fi
+            if [ ! -f "fhir/$v/package.tgz" ]; then
+              echo "::warning::fhir/$v has no package.tgz"
+            fi
+            find "fhir/$v" -type f ! -name package.tgz ! -name package.manifest.json -delete
+            find "fhir/$v" -mindepth 1 -type d -empty -delete
+          done
+
+          du -sh --exclude=.git .
+
       - name: Replace kip.rkkp base url in history.html
         uses: richardrigutins/replace-in-files@0c92dfb8bb0cd7d4a5704dabe9b3bfcb3342f1a5 # v3.1.2
         with:
