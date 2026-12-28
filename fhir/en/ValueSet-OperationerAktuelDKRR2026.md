@@ -1,4 +1,4 @@
-# Operation - aktuel (DKRR) 2026 - KIP Infrastructure v2.27.10
+# Operation - aktuel (DKRR) 2026 - KIP Infrastructure v2.27.11
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/OperationerAktuelDKRR2026 | *Version*:2.27.10 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/OperationerAktuelDKRR2026 | *Version*:2.27.11 |
 | Active as of 2026-12-14 | *Computable Name*:OperationerAktuelDKRR2026 |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "OperationerAktuelDKRR2026",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/OperationerAktuelDKRR2026",
-  "version" : "2.27.10",
+  "version" : "2.27.11",
   "name" : "OperationerAktuelDKRR2026",
   "title" : "Operation - aktuel (DKRR) 2026",
   "status" : "active",

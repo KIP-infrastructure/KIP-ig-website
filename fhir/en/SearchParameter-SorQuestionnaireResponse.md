@@ -1,4 +1,4 @@
-# SorQuestionnaireResponse - KIP Infrastructure v2.27.10
+# SorQuestionnaireResponse - KIP Infrastructure v2.27.11
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/SearchParameter/SorQuestionnaireResponse | *Version*:2.27.10 |
-| Active as of 2026-12-15 | *Computable Name*:SorQuestionnaireResponse |
+| *Official URL*:https://kip.rkkp.dk/fhir/SearchParameter/SorQuestionnaireResponse | *Version*:2.27.11 |
+| Active as of 2026-12-28 | *Computable Name*:SorQuestionnaireResponse |
 
  
 Search By SOR in Questionnaire 
@@ -23,10 +23,10 @@ Search By SOR in Questionnaire
   "resourceType" : "SearchParameter",
   "id" : "SorQuestionnaireResponse",
   "url" : "https://kip.rkkp.dk/fhir/SearchParameter/SorQuestionnaireResponse",
-  "version" : "2.27.10",
+  "version" : "2.27.11",
   "name" : "SorQuestionnaireResponse",
   "status" : "active",
-  "date" : "2026-12-15T12:43:35+00:00",
+  "date" : "2026-12-28T15:12:06+00:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",

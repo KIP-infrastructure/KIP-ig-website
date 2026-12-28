@@ -10,11 +10,11 @@
   "id" : "dk.kip.rkkp.fhir.ig.core",
   "language" : "en",
   "url" : "https://kip.rkkp.dk/fhir/ImplementationGuide/dk.kip.rkkp.fhir.ig.core",
-  "version" : "2.27.10",
+  "version" : "2.27.11",
   "name" : "KIP_Infrastructure",
   "title" : "KIP Infrastructure",
   "status" : "active",
-  "date" : "2026-12-15T12:43:35+00:00",
+  "date" : "2026-12-28T15:12:06+00:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",

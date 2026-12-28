@@ -1,4 +1,4 @@
-# Ledbåndsrekonstruktioner (DKRR) 2026 - KIP Infrastructure v2.27.10
+# Ledbåndsrekonstruktioner (DKRR) 2026 - KIP Infrastructure v2.27.11
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/LedbaandsrekonstruktionDKRR2026 | *Version*:2.27.10 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/LedbaandsrekonstruktionDKRR2026 | *Version*:2.27.11 |
 | Active as of 2026-12-14 | *Computable Name*:LedbaandsrekonstruktionDKRR2026 |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "LedbaandsrekonstruktionDKRR2026",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/LedbaandsrekonstruktionDKRR2026",
-  "version" : "2.27.10",
+  "version" : "2.27.11",
   "name" : "LedbaandsrekonstruktionDKRR2026",
   "title" : "Ledbåndsrekonstruktioner (DKRR) 2026",
   "status" : "active",

@@ -1,4 +1,4 @@
-# HjerterytmeAnalyse - KIP Infrastructure v2.27.10
+# HjerterytmeAnalyse - KIP Infrastructure v2.27.11
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/HjerterytmeAnalyse | *Version*:2.27.10 |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/HjerterytmeAnalyse | *Version*:2.27.11 |
 | Active as of 2022-06-29 | *Computable Name*:HjerterytmeAnalyse |
 
  
@@ -31,7 +31,7 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "HjerterytmeAnalyse",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/HjerterytmeAnalyse",
-  "version" : "2.27.10",
+  "version" : "2.27.11",
   "name" : "HjerterytmeAnalyse",
   "title" : "HjerterytmeAnalyse",
   "status" : "active",

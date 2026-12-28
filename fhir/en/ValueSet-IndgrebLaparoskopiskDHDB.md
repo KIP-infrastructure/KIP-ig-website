@@ -1,4 +1,4 @@
-# Indgreb, laparoskopisk - ingvinalhernie (DHDB) - KIP Infrastructure v2.27.10
+# Indgreb, laparoskopisk - ingvinalhernie (DHDB) - KIP Infrastructure v2.27.11
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/IndgrebLaparoskopiskDHDB | *Version*:2.27.10 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/IndgrebLaparoskopiskDHDB | *Version*:2.27.11 |
 | Active as of 2022-07-20 | *Computable Name*:IndgrebLaparoskopiskDHDB |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "IndgrebLaparoskopiskDHDB",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/IndgrebLaparoskopiskDHDB",
-  "version" : "2.27.10",
+  "version" : "2.27.11",
   "name" : "IndgrebLaparoskopiskDHDB",
   "title" : "Indgreb, laparoskopisk - ingvinalhernie (DHDB)",
   "status" : "active",

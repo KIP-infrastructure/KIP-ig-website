@@ -1,4 +1,4 @@
-# Suturtype langsom resorberbar monofilament ventralhernie (DHDB) - KIP Infrastructure v2.27.10
+# Suturtype langsom resorberbar monofilament ventralhernie (DHDB) - KIP Infrastructure v2.27.11
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SuturLangsomResorberbarMonoDHDB | *Version*:2.27.10 |
+| *Official URL*:https://kip.rkkp.dk/fhir/ValueSet/SuturLangsomResorberbarMonoDHDB | *Version*:2.27.11 |
 | Active as of 2023-07-06 | *Computable Name*:SuturLangsomResorberbarMonoDHDB |
 
  
@@ -37,7 +37,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "SuturLangsomResorberbarMonoDHDB",
   "url" : "https://kip.rkkp.dk/fhir/ValueSet/SuturLangsomResorberbarMonoDHDB",
-  "version" : "2.27.10",
+  "version" : "2.27.11",
   "name" : "SuturLangsomResorberbarMonoDHDB",
   "title" : "Suturtype langsom resorberbar monofilament ventralhernie (DHDB)",
   "status" : "active",

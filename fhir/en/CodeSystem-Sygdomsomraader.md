@@ -1,4 +1,4 @@
-# Sygdomsområder - KIP Infrastructure v2.27.10
+# Sygdomsområder - KIP Infrastructure v2.27.11
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/Sygdomsomraader | *Version*:2.27.10 |
-| Active as of 2026-12-03 | *Computable Name*:Sygdomsomraader |
+| *Official URL*:https://kip.rkkp.dk/fhir/CodeSystem/Sygdomsomraader | *Version*:2.27.11 |
+| Active as of 2026-12-28 | *Computable Name*:Sygdomsomraader |
 
  
 Sygdomsområder i KIP 
@@ -33,11 +33,11 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "Sygdomsomraader",
   "url" : "https://kip.rkkp.dk/fhir/CodeSystem/Sygdomsomraader",
-  "version" : "2.27.10",
+  "version" : "2.27.11",
   "name" : "Sygdomsomraader",
   "title" : "Sygdomsområder",
   "status" : "active",
-  "date" : "2026-12-03T00:00:00+02:00",
+  "date" : "2026-12-28T00:00:00+01:00",
   "publisher" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
   "contact" : [{
     "name" : "Sundhedsvæsenets Kvalitetsinstitut with Trifork Digital Health A/S",
@@ -153,7 +153,7 @@ This Code system is referenced in the definition of the following value sets:
     "definition" : "Dansk Korsbåndsregister",
     "property" : [{
       "code" : "comment",
-      "valueString" : "Erstattet af dksr (Dansk Korsbånd og Skade Register) pr. 1. januar 2027"
+      "valueString" : "Erstattet af dksr (Dansk Korsbåndsskade Register) pr. 1. januar 2027"
     },
     {
       "code" : "effectiveDate",
@@ -171,7 +171,7 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "dksr",
     "display" : "DKSR",
-    "definition" : "Dansk Korsbånd og Skade Register"
+    "definition" : "Dansk Korsbåndsskade Register"
   },
   {
     "code" : "dmpn",
